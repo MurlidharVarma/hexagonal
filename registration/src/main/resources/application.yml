@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: registration
+    version: 0.0.1
+
+  docker:
+    compose:
+      enabled: false
+  jackson:
+    serialization:
+      FAIL_ON_EMPTY_BEANS: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        exclude:
+          - shutdown
+server:
+  port: 8081
